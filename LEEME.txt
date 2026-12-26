@@ -1,0 +1,14 @@
+MI DÍA — DEMO PARA IPHONE
+
+Incluye una app web instalable (PWA) con:
+- Lista de tareas
+- Agregar, completar y eliminar tareas
+- Guardado local en el navegador
+- Iconos y modo de pantalla completa
+
+Para instalarla en iPhone:
+1. Publica esta carpeta en un alojamiento HTTPS (por ejemplo, GitHub Pages).
+2. Abre la URL publicada en Safari en el iPhone.
+3. Toca Compartir > Añadir a pantalla de inicio.
+
+No requiere cuenta ni servidor de base de datos. Los datos se guardan en el dispositivo/navegador.
